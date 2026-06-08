@@ -1,0 +1,2 @@
+var t=document.querySelector(".wall"),e=document.querySelector(".spider");t.addEventListener("click",function(i){var c=t.getBoundingClientRect(),n=i.clientX-c.left,l=i.clientY-c.top,o=n-e.offsetWidth/2,f=l-e.offsetHeight/2;o<0&&(o=0),o>t.clientWidth-e.offsetWidth&&(o=t.clientWidth-e.offsetWidth),f<0&&(f=0),f>t.clientHeight-e.offsetHeight&&(f=t.clientHeight-e.offsetHeight),e.style.left="".concat(o,"px"),e.style.top="".concat(f,"px")});
+//# sourceMappingURL=index.c43864c0.js.map
